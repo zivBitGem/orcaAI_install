@@ -1,0 +1,32 @@
+{
+  "devices": [
+    {
+      "name": "Samsung Galaxy Tab S11 Ultra Wi-Fi",
+      "enabled": true,
+      "identification": {
+        "ro.product.manufacturer": "samsung",
+        "ro.product.brand": "samsung",
+        "ro.product.model": "SM-X930",
+        "ro.product.device": "gts11uwifi",
+        "ro.product.name": "gts11uwifixx",
+        "ro.product.board": "gts11uwifi"
+      },
+      "android": {
+        "ro.build.version.release": "16",
+        "ro.build.version.sdk": "36",
+        "ro.build.version.security_patch": "2026-09-05",
+        "ro.build.version.incremental": "X930XXS9BZI1",
+        "ro.build.version.codename": "REL"
+      },
+      "firmware": {
+        "ro.build.display.id": "BP4A.251205.006.X930XXS9BZI1",
+        "ro.build.id": "BP4A.251205.006",
+        "ro.build.fingerprint": "samsung/gts11uwifixx/gts11uwifi:16/BP4A.251205.006/X930XXS9BZI1_OXM9BZI1:user/release-keys",
+        "ro.build.type": "user",
+        "ro.build.tags": "release-keys",
+        "ro.bootloader": "X930XXS9BZI1",
+        "gsm.version.baseband": null
+      }
+    }
+  ]
+}
